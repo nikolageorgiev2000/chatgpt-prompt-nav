@@ -2,6 +2,10 @@
 
 `chatgpt-prompt-nav` is a Chrome and Brave extension that adds a narrow prompt rail to ChatGPT. Jump back to what you asked without scrolling through long replies.
 
+![ChatGPT Prompt Nav demo](assets/demo.gif)
+
+[Installation instructions](#install-in-chrome-or-brave)
+
 ## Features
 
 - Hover over a tick or focus it with Tab to preview a prompt. Click it or press Enter to jump there. The longer tick marks your current position.
@@ -13,7 +17,7 @@
 1. On GitHub, choose **Code → Download ZIP**, then extract the ZIP. No build is needed.
 2. Open `chrome://extensions` in Chrome or `brave://extensions` in Brave and enable **Developer mode**.
 3. Click **Load unpacked** and select the extracted folder that contains `manifest.json`.
-4. Refresh any open ChatGPT tabs, then open a conversation.
+4. Confirm **ChatGPT Prompt Nav** appears in your extensions list. Refresh any open ChatGPT tabs, then open a conversation.
 
 To update, replace the files in the loaded folder, click **Reload** on the extension card, and refresh ChatGPT.
 
